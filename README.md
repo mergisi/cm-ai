@@ -31,3 +31,22 @@ Local autosave is active. In **Save / Load**, use **Export save** to keep a back
 ## Project status and license
 
 CM AI is a prototype. No license file is currently included in this repository.
+
+## Contributing
+
+Fork this repository, create a branch, and open a pull request with your changes. Contributions of teams are welcome.
+
+To contribute teams, export them as JSON from the Team Editor and add the file under `teams/` in your fork. Back up your editor database first, then test the file with Import teams; importing replaces the editor database. Describe the teams and your test in the pull request. Team files must be imported manually; adding a file does not automatically add clubs to the default database.
+
+Share only data and assets you have permission to contribute, and do not include private information.
+
+## Screenshots
+
+### Team editor
+![Team Editor showing the fictional Ashmere Athletic squad](team-editor.png)
+
+### Tactics
+![Ashmere Athletic in a 4-3-3 formation](tactics.png)
+
+### Match centre
+![Match Centre showing live commentary](match-centre.png)
