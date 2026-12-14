@@ -1,1 +1,33 @@
-# cm-ai
+# CM AI
+
+CM AI is a browser-based football management prototype inspired by classic management games. Choose a club, play a season and build your own squads.
+
+This repository contains CM AI, not the original Championship Manager 01/02 game or installer.
+
+## Get started
+
+On this repository, choose **Code → Download ZIP**, unzip the archive and open **CM-AI-Setup.html** in a browser. Chrome has been used to test the local file. Choose **Start New Game** and follow the setup, or choose **Quick Start Game**.
+
+The game is designed to run offline after download. You do not need an AI service to play.
+
+## What you can do
+
+Play a league season and see the table, fixtures and results. Follow match commentary, adjust tactics and make substitutions. Create clubs and edit player names, roles and skills in the Team Editor. Import or export team data, and save or load your progress.
+
+## Build and import teams
+
+Open **Team Editor** to add an empty club or one with a sample squad. Save each player row before moving on. The first 11 players start; put a goalkeeper first. Editor changes apply to new seasons. Select a club and use **Start season with this club** when ready.
+
+Use **Export teams** to download the editor database as JSON. Keep a backup before importing: **Import teams** replaces the editor database, while the current season stays intact.
+
+You can use your own AI tool to help create squads. Export the sample teams first, provide that JSON as a template, and ask the tool to preserve its structure, field names and data types. Save the result as a JSON file, import it in the Team Editor and check the clubs, roles and ratings before starting a new season. AI-generated data may contain mistakes.
+
+Example prompt: Using this CM AI team export as a template, create squads for [your clubs]. Preserve the JSON structure, field names, data types and role values. Put a goalkeeper first and the starting 11 first. Return valid JSON only.
+
+## Save and move your game
+
+Local autosave is active. In **Save / Load**, use **Export save** to keep a backup before changing browsers, moving the game or clearing browser data. **Load save** restores both the editor and the season.
+
+## Project status and license
+
+CM AI is a prototype. No license file is currently included in this repository.
