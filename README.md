@@ -1,5 +1,7 @@
 # CM AI
 
+![Match Centre showing live commentary](match-centre.png)
+
 CM AI is a browser-based football management prototype inspired by classic management games. Choose a club, play a season and build your own squads.
 
 This repository contains CM AI, not the original Championship Manager 01/02 game or installer.
@@ -56,5 +58,4 @@ Share only data and assets you have permission to contribute, and do not include
 ### Tactics
 ![Ashmere Athletic in a 4-3-3 formation](tactics.png)
 
-### Match centre
-![Match Centre showing live commentary](match-centre.png)
+
