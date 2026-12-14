@@ -1,8 +1,10 @@
 # CM AI
 
+CM AI is a browser-based football management prototype inspired by classic management games.
+
 ![Match Centre showing live commentary](match-centre.png)
 
-CM AI is a browser-based football management prototype inspired by classic management games. Choose a club, play a season and build your own squads.
+Choose a club, play a season and build your own squads.
 
 This repository contains CM AI, not the original Championship Manager 01/02 game or installer.
 
