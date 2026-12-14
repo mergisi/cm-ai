@@ -20,15 +20,16 @@ Open **Team Editor** to add an empty club or one with a sample squad. Save each 
 
 Use **Export teams** to download the editor database as JSON. Keep a backup before importing: **Import teams** replaces the editor database, while the current season stays intact.
 
-You can use your own AI tool to help create squads. Export the sample teams first, provide that JSON as a template, and ask the tool to preserve its structure, field names and data types. Save the result as a JSON file, import it in the Team Editor and check the clubs, roles and ratings before starting a new season. AI-generated data may contain mistakes.
+To create squads with ChatGPT or Claude, export the sample teams first. Attach the exported JSON (or paste its contents) in a new chat. Copy the prompt below, replace [your clubs] with the teams you want, and send it with the JSON. Save the response as a .json file, import it in the Team Editor, and check the clubs, roles and ratings before starting a new season. AI-generated data may contain mistakes.
 
 Example prompt:
 
 ```
-Using this CM AI team export as a template, create squads for [your clubs].
-Preserve the JSON structure, field names, data types and role values.
-Put a goalkeeper first and the starting 11 first.
-Return valid JSON only.
+Using the attached or pasted CM AI team export as a template, create squads for [your clubs].
+Preserve the exact JSON structure, field names, data types and role values.
+For each club, put a goalkeeper first and the starting 11 in the first 11 positions.
+Return the complete valid JSON only, without Markdown or explanations.
+If no template is provided, ask me to provide it instead.
 ```
 
 ## Save and move your game
