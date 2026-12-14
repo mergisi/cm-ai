@@ -22,7 +22,14 @@ Use **Export teams** to download the editor database as JSON. Keep a backup befo
 
 You can use your own AI tool to help create squads. Export the sample teams first, provide that JSON as a template, and ask the tool to preserve its structure, field names and data types. Save the result as a JSON file, import it in the Team Editor and check the clubs, roles and ratings before starting a new season. AI-generated data may contain mistakes.
 
-Example prompt: Using this CM AI team export as a template, create squads for [your clubs]. Preserve the JSON structure, field names, data types and role values. Put a goalkeeper first and the starting 11 first. Return valid JSON only.
+Example prompt:
+
+```
+Using this CM AI team export as a template, create squads for [your clubs].
+Preserve the JSON structure, field names, data types and role values.
+Put a goalkeeper first and the starting 11 first.
+Return valid JSON only.
+```
 
 ## Save and move your game
 
