@@ -50,7 +50,9 @@ CM AI is a prototype. No license file is currently included in this repository.
 
 Fork this repository, create a branch, and open a pull request with your changes. Contributions of teams are welcome.
 
-To contribute teams, export them as JSON from the Team Editor and add the file under `teams/` in your fork. Back up your editor database first, then test the file with Import teams; importing replaces the editor database. Describe the teams and your test in the pull request. Team files must be imported manually; adding a file does not automatically add clubs to the default database.
+To contribute teams, export them as JSON from the Team Editor and add the file under `data/teams/` in your fork. Back up your editor database first, then test the file with Import teams; importing replaces the editor database. Describe the teams and your test in the pull request. Team files must be imported manually; adding a file does not automatically add clubs to the default database.
+
+See the [team data contribution guide](data/teams/README.md) for package formats, folder paths, and the review checklist.
 
 Share only data and assets you have permission to contribute, and do not include private information.
 
