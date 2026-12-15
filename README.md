@@ -1,8 +1,10 @@
-# CM AI
+# :soccer: CM AI
 
 CM AI is a browser-based football management prototype inspired by classic management games.
 
 ![Match Centre showing live commentary](match-centre.png)
+
+![Browser: local HTML](https://img.shields.io/badge/Browser-local%20HTML-1f6feb?logo=html5&logoColor=white) ![Play: offline after download](https://img.shields.io/badge/Play-offline%20after%20download-2ea44f) ![Squads: JSON import](https://img.shields.io/badge/Squads-JSON%20import-8957e5?logo=json&logoColor=white)
 
 Choose a club, play a season and build your own squads.
 
