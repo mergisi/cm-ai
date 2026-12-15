@@ -1,0 +1,344 @@
+{
+  "teams": [
+    {
+      "name": "Ashmere Athletic",
+      "players": [
+        {
+          "name": "Elian Voss",
+          "pos": "GK",
+          "rating": 80
+        },
+        {
+          "name": "Taren Dalk",
+          "pos": "DF",
+          "rating": 71
+        },
+        {
+          "name": "Niko Saren",
+          "pos": "DF",
+          "rating": 70
+        },
+        {
+          "name": "Marek Venn",
+          "pos": "DF",
+          "rating": 81
+        },
+        {
+          "name": "Rian Corv",
+          "pos": "DF",
+          "rating": 74
+        },
+        {
+          "name": "Soren Hale",
+          "pos": "MF",
+          "rating": 73
+        },
+        {
+          "name": "Lio Draven",
+          "pos": "MF",
+          "rating": 73
+        },
+        {
+          "name": "Arin Kest",
+          "pos": "MF",
+          "rating": 72
+        },
+        {
+          "name": "Davi Morn",
+          "pos": "MF",
+          "rating": 81
+        },
+        {
+          "name": "Kellan Rusk",
+          "pos": "FW",
+          "rating": 71
+        },
+        {
+          "name": "Milo Arden",
+          "pos": "FW",
+          "rating": 80
+        },
+        {
+          "name": "Oren Vael",
+          "pos": "GK",
+          "rating": 69
+        },
+        {
+          "name": "Finn Calder",
+          "pos": "DF",
+          "rating": 66
+        },
+        {
+          "name": "Jarek Sill",
+          "pos": "MF",
+          "rating": 59
+        },
+        {
+          "name": "Teo Brask",
+          "pos": "FW",
+          "rating": 67
+        },
+        {
+          "name": "Remi Dorn",
+          "pos": "DF",
+          "rating": 64
+        }
+      ]
+    },
+    {
+      "name": "Ravenholt United",
+      "players": [
+        {
+          "name": "Ronan Vey",
+          "pos": "GK",
+          "rating": 70
+        },
+        {
+          "name": "Cian Merrow",
+          "pos": "DF",
+          "rating": 70
+        },
+        {
+          "name": "Luka Dren",
+          "pos": "DF",
+          "rating": 71
+        },
+        {
+          "name": "Eren Falk",
+          "pos": "DF",
+          "rating": 73
+        },
+        {
+          "name": "Joren Pell",
+          "pos": "DF",
+          "rating": 73
+        },
+        {
+          "name": "Silas Wren",
+          "pos": "MF",
+          "rating": 78
+        },
+        {
+          "name": "Kiro Neld",
+          "pos": "MF",
+          "rating": 79
+        },
+        {
+          "name": "Natan Grell",
+          "pos": "MF",
+          "rating": 70
+        },
+        {
+          "name": "Elias Torr",
+          "pos": "MF",
+          "rating": 78
+        },
+        {
+          "name": "Dario Venn",
+          "pos": "FW",
+          "rating": 73
+        },
+        {
+          "name": "Arel Korr",
+          "pos": "FW",
+          "rating": 81
+        },
+        {
+          "name": "Ivo Thane",
+          "pos": "GK",
+          "rating": 68
+        },
+        {
+          "name": "Rafe Hesk",
+          "pos": "DF",
+          "rating": 69
+        },
+        {
+          "name": "Noel Varek",
+          "pos": "MF",
+          "rating": 66
+        },
+        {
+          "name": "Sami Brann",
+          "pos": "FW",
+          "rating": 64
+        },
+        {
+          "name": "Luan Fenn",
+          "pos": "DF",
+          "rating": 61
+        }
+      ]
+    },
+    {
+      "name": "Silverfen Rovers",
+      "players": [
+        {
+          "name": "Emil Rell",
+          "pos": "GK",
+          "rating": 77
+        },
+        {
+          "name": "Timo Varin",
+          "pos": "DF",
+          "rating": 79
+        },
+        {
+          "name": "Leon Esk",
+          "pos": "DF",
+          "rating": 74
+        },
+        {
+          "name": "Aron Velk",
+          "pos": "DF",
+          "rating": 70
+        },
+        {
+          "name": "Mikel Dorr",
+          "pos": "DF",
+          "rating": 72
+        },
+        {
+          "name": "Sander Kelm",
+          "pos": "MF",
+          "rating": 81
+        },
+        {
+          "name": "Leni Frost",
+          "pos": "MF",
+          "rating": 76
+        },
+        {
+          "name": "Jovan Raye",
+          "pos": "MF",
+          "rating": 75
+        },
+        {
+          "name": "Neri Soln",
+          "pos": "MF",
+          "rating": 74
+        },
+        {
+          "name": "Casian Trell",
+          "pos": "FW",
+          "rating": 72
+        },
+        {
+          "name": "Evin Moss",
+          "pos": "FW",
+          "rating": 73
+        },
+        {
+          "name": "Alon Byrn",
+          "pos": "GK",
+          "rating": 63
+        },
+        {
+          "name": "Kian Velt",
+          "pos": "DF",
+          "rating": 59
+        },
+        {
+          "name": "Daren Sorn",
+          "pos": "MF",
+          "rating": 59
+        },
+        {
+          "name": "Ilias Renn",
+          "pos": "FW",
+          "rating": 64
+        },
+        {
+          "name": "Nils Harl",
+          "pos": "DF",
+          "rating": 59
+        }
+      ]
+    },
+    {
+      "name": "Westbracken City",
+      "players": [
+        {
+          "name": "Adan Kerr",
+          "pos": "GK",
+          "rating": 75
+        },
+        {
+          "name": "Bram Selk",
+          "pos": "DF",
+          "rating": 75
+        },
+        {
+          "name": "Riko Varn",
+          "pos": "DF",
+          "rating": 79
+        },
+        {
+          "name": "Eamon Crest",
+          "pos": "DF",
+          "rating": 74
+        },
+        {
+          "name": "Jonas Dall",
+          "pos": "DF",
+          "rating": 70
+        },
+        {
+          "name": "Olin Marsh",
+          "pos": "MF",
+          "rating": 81
+        },
+        {
+          "name": "Tavi Kroll",
+          "pos": "MF",
+          "rating": 77
+        },
+        {
+          "name": "Mateo Vire",
+          "pos": "MF",
+          "rating": 78
+        },
+        {
+          "name": "Isen Norr",
+          "pos": "MF",
+          "rating": 71
+        },
+        {
+          "name": "Rami Holt",
+          "pos": "FW",
+          "rating": 76
+        },
+        {
+          "name": "Kade Ferin",
+          "pos": "FW",
+          "rating": 71
+        },
+        {
+          "name": "Loris Vask",
+          "pos": "GK",
+          "rating": 66
+        },
+        {
+          "name": "Nando Brell",
+          "pos": "DF",
+          "rating": 62
+        },
+        {
+          "name": "Eryk Dane",
+          "pos": "MF",
+          "rating": 68
+        },
+        {
+          "name": "Salo Merek",
+          "pos": "FW",
+          "rating": 67
+        },
+        {
+          "name": "Vito Cairn",
+          "pos": "DF",
+          "rating": 63
+        }
+      ]
+    }
+  ]
+}
